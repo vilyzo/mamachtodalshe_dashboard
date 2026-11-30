@@ -243,12 +243,12 @@ h2 {
     <div class="progress-label">88% готово</div>
   </div>
   <div class="stat-grid">
-    <div class="stat-card"><span class="stat-label">готово</span><span class="stat-count">497</span></div>
+    <div class="stat-card"><span class="stat-label">готово</span><span class="stat-count">503</span></div>
     <div class="stat-card"><span class="stat-label">сейчас проверяем</span><span class="stat-count">1</span></div>
-    <div class="stat-card"><span class="stat-label">в очереди, ещё не спроектировано</span><span class="stat-count">58</span></div>
-    <div class="stat-card"><span class="stat-label">решили не делать</span><span class="stat-count">12</span></div>
+    <div class="stat-card"><span class="stat-label">в очереди, ещё не спроектировано</span><span class="stat-count">57</span></div>
+    <div class="stat-card"><span class="stat-label">решили не делать</span><span class="stat-count">13</span></div>
   </div>
-  <div class="stats-footnote">Всего задач в трекере разработки: 568.</div>
+  <div class="stats-footnote">Всего задач в трекере разработки: 574.</div>
 
   <div class="eyebrow">Блокирует прогресс</div>
   <h2 style="margin-top:0;">Нужно от тебя</h2>
@@ -440,10 +440,21 @@ h2 {
       <div class="block-note block-more-rest">проверка медицинского содержания ответов врачом, после неё включим для всех.</div>
     </details>
   </div>
+  <div class="block">
+    <div class="block-top">
+      <div class="block-name">Если приложение недоступно</div>
+      <div class="badge" style="color:var(--badge-done-fg); background:var(--badge-done-bg);">Готово</div>
+    </div>
+    <details class="block-more">
+      <summary class="block-note">Готово целиком: если сервер приложения временно недоступен (сбой или работы), мама не видит техническую ошибку или пустой экран — вместо этого показывается короткое понятное сообщение от проекта в трёх местах: в боте при первом же обращении (кнопка открытия приложения не показывается), в самом приложении и на сайте, включая короткий адрес mamachtodalshe.ru. Приложение автоматически замечает сбой и само возвращается к обычной работе, когда сервер снова отвечает; когда всё в порядке, поведение…</summary>
+      <div class="block-note block-more-rest">ничем не отличается от прежнего. Короткий адрес сайта уже открывается, сертификат подключён.</div>
+    </details>
+  </div>
 
   <div class="eyebrow">История обновлений</div>
   <h2 style="margin-top:0;">Что нового</h2>
   <ul class="changelog">
+    <li><span class="cl-date">2026-11-30</span><div>Теперь, если приложение или сайт временно не открываются с нашей стороны (сбой или работы на сервере), мама вместо технической ошибки видит короткое понятное сообщение от проекта — в боте при первом же обращении, в приложении и на сайте. Приложение само замечает сбой и само возвращается к обычной работе, когда сервер снова в порядке. Сайт теперь открывается и по короткому адресу mamachtodalshe.ru.</div></li>
     <li><span class="cl-date">2026-11-30</span><div>Исправили ответы службы заботы: теперь ответ анонимного администратора служебного чата доходит до мамы, а сотрудник видит, кто написал обращение. Длинные ответы доставляются целиком.</div></li>
     <li><span class="cl-date">2026-11-29</span><div>Готов «Дневник малыша»: главная страница с карточкой ребёнка, быстрой записью кормления и последними записями, а также экран «Все записи» с фильтрами по кормлению и навыкам. Если связь пропала и ты нажала «Сохранить» ещё раз, кормление не запишется дважды. Остальные плитки (сон, самочувствие, рост и вес, моменты) появятся следующими шагами.</div></li>
     <li><span class="cl-date">2026-11-29</span><div>Подготовили автоматическую очистку старых диалогов с ИИ-ассистентом: переписка хранится не меньше 12 месяцев, потом удаляется. Пока функция выключена и включится после согласования формулировки с юристом.</div></li>
